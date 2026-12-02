@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 1.1rem;
+    color: #333;
+    background-color: #fff;
+}
+
+header,
+main,
+footer {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+h1 {
+    margin: 1.5rem 0 1rem;
+    font-family: Merriweather, Georgia, serif;
+    font-size: 1.5rem;
+    color: navy;
+}
+
+form {
+    display: grid;
+    gap: 1.25rem;
+    padding: 1.5rem;
+    background-color: #eee;
+    border: 1px solid rgb(0 0 0 / 0.1);
+    border-radius: 0.4rem;
+}
+
+.form-item {
+    display: grid;
+    gap: 0.5rem;
+}
+
+label {
+    font-family: Merriweather, Georgia, serif;
+    font-size: 1rem;
+    color: #222;
+}
+
+.q-num {
+    color: navy;
+    font-weight: bold;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 0.65rem;
+    font-family: Roboto, Arial, sans-serif;
+    font-size: 1rem;
+    border: 1px solid #aaa;
+    border-radius: 0.25rem;
+    background-color: #fff;
+}
+
+pre {
+    width: 75%;
+    margin: 0.25rem auto;
+    padding: 0.85rem 1rem;
+    background-color: #333;
+    color: #fff;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.95rem;
+}
+
+button {
+    width: 100%;
+    padding: 0.85rem;
+    margin-top: 0.5rem;
+    background-color: navy;
+    color: #fff;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 0.4rem;
+    cursor: pointer;
+}
+
+button:hover,
+button:focus-visible {
+    background-color: darkgreen;
+}
+
+footer {
+    margin-top: 1.25rem;
+    padding-top: 0.75rem;
+    text-align: center;
+    font-size: 0.85rem;
+    color: #666;
+    border-top: 1px solid #ccc;
+}
+
+```[cite: 19,
+20]
